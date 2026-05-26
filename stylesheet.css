@@ -1,0 +1,106 @@
+/* Ogólne ustawienia */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #3a3a3a;
+    color: #333;
+}
+
+/* Układ główny */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Lewa część (ciemna) */
+.left-panel {
+    background-color: #3a3a3a;
+    color: #a8c4ff;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.left-panel h1 {
+    font-size: 64px;
+    margin: 0;
+    color: #a8c4ff;
+}
+
+.left-panel p {
+    color: #ccc;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Prawa część (jasnoniebieska) */
+.right-panel {
+    background-color: #9bb8e8;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-panel h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Formularz logowania */
+.login-box {
+    background-color: transparent;
+    width: 300px;
+    text-align: center;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #5fa000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login-box button:hover {
+    background-color: #4a8000;
+}
+
+/* Alert */
+.alert {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    display: none;
+}
+
+/* Stopka */
+.footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: #ccc;
+    font-size: 14px;
+    padding: 0 40px;
+}
